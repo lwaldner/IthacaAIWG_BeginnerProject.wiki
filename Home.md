@@ -1,4 +1,4 @@
-# Welcome to the IthacaAIWP_BeginnerProject wiki!
+# Welcome to the BeginnerProject wiki!
 
 This wiki details each part of the AIWP beginner project.
 
