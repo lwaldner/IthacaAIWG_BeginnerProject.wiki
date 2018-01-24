@@ -20,4 +20,4 @@ Download at -> https://www.anaconda.com/download/
 
 ## Community & Support
 
-We highly encourage anyone who is following along with this to join our slack group at www.slack.com and join the beginner-project channel for help, resources and discussion on the project. 
+We highly encourage anyone who is following along with this to join our slack group at http://goo.gl/tiqrHU and join the beginner-project channel for help, resources and discussion on the project. 
