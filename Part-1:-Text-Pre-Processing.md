@@ -66,4 +66,4 @@ You are also encouraged to write any other helper functions you may find helpful
 
 ### Resources
 
-This part covers many of the concepts in chapter 3 of the NLTK book. For examples of how to perform many of the tasks in this part feel free to reference the NLTK book at http://www.nltk.org/book/ch03.html. 
+This part covers many of the concepts in chapter 3 of the NLTK book. In addition the NLTK book offers an introduction to many of the methods of processing text in python. For examples of how to perform many of the tasks in this part feel free to reference the NLTK book at http://www.nltk.org/book/ch03.html. 
