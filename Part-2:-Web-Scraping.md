@@ -50,7 +50,11 @@ Finally, the `cache.db` will contain the mapping between categories-items-urls. 
 
 We will be using sqlite for our database and the sqlite3 python library. The docs for the sqlite3 library can be found at https://docs.python.org/3.4/library/sqlite3.html.
 
-We also have provided the python file WebDB.py which provides helper functions for interacting with the db.  
+We also have provided the python file WebDB.py which provides helper functions for interacting with the db. 
+
+#### Cache Regeneration 
+
+At times while working on this project you may find it very very useful to delete your cache. For this reason we highly suggest writing code that can regenerate the directory structure and db file. 
 
 ### Meta-Searching
 
