@@ -1,4 +1,3 @@
-# Part 1: Text Pre-Processing
 
 The starter code for this part is located in `part_1/TextProcessor.py`
 
