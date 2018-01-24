@@ -18,4 +18,6 @@ We will be using python 3.6 for this project. In addition we will be using a num
 
 Download at -> https://www.anaconda.com/download/ 
 
+## Community & Support
+
 We highly encourage anyone who is following along with this to join our slack group at www.slack.com and join the beginner-project channel for help, resources and discussion on the project. 
