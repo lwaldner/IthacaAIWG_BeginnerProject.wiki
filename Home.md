@@ -1,4 +1,4 @@
-# Welcome to the BeginnerProject wiki!
+# Welcome To The Beginner Project Wiki!
 
 This wiki details each part of the AIWP beginner project.
 
