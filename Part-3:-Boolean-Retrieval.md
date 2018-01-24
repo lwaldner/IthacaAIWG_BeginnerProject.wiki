@@ -24,9 +24,9 @@ Another way to think about the structure is that it is a dictionary of dictionar
 
 Some Examples:
 
-*Lets say I want to see which documents have the word `party` in them. With the inverted index I can do the following `index['party'].keys()` which will return a list of document id's.
+* Lets say I want to see which documents have the word `party` in them. With the inverted index I can do the following `index['party'].keys()` which will return a list of document id's.
 
-*Lets say I want to see how many times a token appears in a document. I can do the following with the inverted index `len(index[token][doc_id])` which will return the number of times the token appears in a given document. 
+* Lets say I want to see how many times a token appears in a document. I can do the following with the inverted index `len(index[token][doc_id])` which will return the number of times the token appears in a given document. 
 
 Using this inverted index you will be able to support all of the described queries. 
 
