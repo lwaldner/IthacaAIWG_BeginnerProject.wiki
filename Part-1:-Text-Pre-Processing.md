@@ -27,7 +27,7 @@ Using the starting class located at `part_1/TextProcessor.py` we will write the 
     This method will download a web page, parse out all HTML, CSS and JS, tokenize and return the processed 
     data. 
 
-    Hint: Use urllib to download a webpage. Then use BeautifulSoup4 
+    Hint: Use requests to download a webpage. Then use BeautifulSoup4 
     (https://www.crummy.com/software/BeautifulSoup/) to parse the HTML. Remove punctuation (try RegEx) and break 
     text into tokens. 
 
@@ -66,3 +66,17 @@ You are also encouraged to write any other helper functions you may find helpful
 ### Resources
 
 This part covers many of the concepts in chapter 3 of the NLTK book. In addition the NLTK book offers an introduction to many of the methods of processing text in python. For examples of how to perform many of the tasks in this part feel free to reference the NLTK book at http://www.nltk.org/book/ch03.html. 
+
+### Validation
+
+To ensure you are methods are correct run your code on this article https://www.wired.com/2004/10/tail/. Then compare your results to mine. It's okay if your results differ but they shouldn't be more than a 1 or 200 off of mine.
+
+My results:
+
+```
+The Long Tail | WIRED
+Number of Tokens: 6525
+Number of Terms: 1810
+Number of Terms after lowercase: 1664
+Number of Terms after Porter Stemmer: 1415
+``` 
