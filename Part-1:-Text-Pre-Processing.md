@@ -61,11 +61,11 @@ Using the starting class located at `part_1/TextProcessor.py` we will write the 
 
 ### Additional Challenges 
 
-1. Since this code will be processing large amounts of data runtime complexity is a concern. One challenge is to complete this part without using any for-loops or list comprehension methods. To do this it is encouraged to use NumPy arrays and operations which perform list operations using transpiled c code. Numpy is included with Anaconda and docs can be found at [here](https://docs.scipy.org/doc/numpy-1.14.0/reference/).  
+1. Since this code will be processing large amounts of data runtime complexity is a concern. One challenge is to complete this part without using any for-loops or list comprehension methods. To do this it is encouraged to use NumPy arrays and operations which perform list operations using transpiled c code. Numpy is included with Anaconda and docs can be found [here](https://docs.scipy.org/doc/numpy-1.14.0/reference/).  
 
 ### Resources
 
-This part covers many of the concepts in chapter 3 of the NLTK book. In addition the NLTK book offers an introduction to many of the methods of processing text in python. For examples of how to perform many of the tasks in this part feel free to reference the NLTK book at http://www.nltk.org/book/ch03.html. 
+This part covers many of the concepts in chapter 3 of the NLTK book. In addition the NLTK book offers an introduction to many of the methods of processing text in python. For examples of how to perform many of the tasks in this part feel free to reference the NLTK book [here](http://www.nltk.org/book/ch03.html). 
 
 ### Validation
 
