@@ -3,9 +3,9 @@
 This wiki details each part of the AIWP beginner project.
 
 The project is broken down into the following parts:
-1. [Text pre-processing](/Part-1:-Text-Pre-Processing)
-2. [Web scraping](/Part-2:-Web-Scraping)
-3. [Boolean retrieval](/Part-3:-Boolean-Retrieval)
+1. [Text pre-processing](/lwaldner/IthacaAIWG_BeginnerProject/wiki/Part-1:-Text-Pre-Processing)
+2. [Web scraping](/lwaldner/IthacaAIWG_BeginnerProject/wiki/Part-2:-Web-Scraping)
+3. [Boolean retrieval](/lwaldner/IthacaAIWG_BeginnerProject/wiki/Part-3:-Boolean-Retrieval)
 4. Ranked Retrieval (WIP)
 5. Evaluation (WIP)
 6. TBD 
