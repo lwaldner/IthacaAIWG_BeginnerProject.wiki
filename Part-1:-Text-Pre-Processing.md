@@ -3,7 +3,7 @@ The starter code for this part is located in [`part_1/TextProcessor.py`].(/lwald
 
 ### Introduction
 
-One challenge every information retrieval system faces is processing unstructured data (html, documents, images, etc.) into structured data. In this part we will build a python class that will process HTML pages into a structured format. 
+One challenge every information retrieval system faces is processing unstructured data (HTML, documents, images, etc.) into structured data. In this part we will build a python class that will process HTML pages into a structured format. 
 
 Specifically our python class will do the following:
 
@@ -57,11 +57,11 @@ Using the starting class located at `part_1/TextProcessor.py` we will write the 
     This function finds all of the unique tokens in the input list and returns them sorted by how often they 
     appear in the input list. 
 
-You are also encouraged to write any other helper functions you may find helpful. 
+    You are also encouraged to write any other helper functions you may find helpful. 
 
 ### Additional Challenges 
 
-1. Since this code will be processing large amounts of data runtime complexity is a concern. One challenge is to complete this part without using any for-loops or list comprehension methods. To do this it is encouraged to use NumPy arrays and operations which perform list operations using transpiled c code. Numpy is included with Anaconda and docs can be found at https://docs.scipy.org/doc/numpy-1.14.0/reference/.  
+1. Since this code will be processing large amounts of data runtime complexity is a concern. One challenge is to complete this part without using any for-loops or list comprehension methods. To do this it is encouraged to use NumPy arrays and operations which perform list operations using transpiled c code. Numpy is included with Anaconda and docs can be found at [here](https://docs.scipy.org/doc/numpy-1.14.0/reference/).  
 
 ### Resources
 
