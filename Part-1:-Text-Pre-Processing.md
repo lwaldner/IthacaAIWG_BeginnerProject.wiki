@@ -1,5 +1,5 @@
 
-The starter code for this part is located in [`part_1/TextProcessor.py`](/lwaldner/IthacaAIWG_BeginnerProject/blob/master/part_1/TextProcessor.py)
+The starter code for this part is located in [`part_1/TextProcessor.py`].(/lwaldner/IthacaAIWG_BeginnerProject/blob/master/part_1/TextProcessor.py)
 
 ### Introduction
 
