@@ -1,4 +1,4 @@
-The starter code for this part is located in **Figure out where this will be**
+The starter code for this part is located in `part_2/`
 
 ### Introduction
 
