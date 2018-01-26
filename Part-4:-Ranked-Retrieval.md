@@ -1,4 +1,3 @@
-The starter code for this part is located in `part_4/`
 
 ## Introduction
 
